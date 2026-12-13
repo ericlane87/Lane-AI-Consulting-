@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Lane Automation & Consulting helps businesses save time, reduce manual work, and build practical AI-powered automation systems.">
+    <meta name="description" content="Eric Lane builds practical automations for repetitive reporting, spreadsheet cleanup, and manual data entry. Start with one workflow your team repeats.">
     <title>Lane Automation & Consulting</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +31,7 @@
         <a href="#calculator">Calculator</a>
         <a href="#process">Process</a>
         <a href="#faq">FAQ</a>
-        <a class="nav-cta" href="#contact">Book a Consult</a>
+        <a class="nav-cta" href="#contact">Show me your workflow</a>
       </nav>
     </header>
 
@@ -44,41 +44,69 @@
         <div class="container hero-content">
           <div class="hero-copy">
             <p class="eyebrow">Lane Automation & Consulting</p>
-            <h1>AI and automation that create savings, speed, and growth.</h1>
+            <h1>What’s one task your team does over and over?</h1>
             <p class="hero-subhead">
-              We help you win more work, reduce labor cost, respond faster, clean up messy processes, and build practical systems that keep the business moving.
+              I build automations for the work your team keeps repeating on a computer: copying data between systems, building reports, and following up with customers.
             </p>
             <div class="hero-actions">
-              <a class="button primary" href="#contact">Find Savings In The Workflow</a>
-              <a class="button secondary" href="#use-cases">See Use Cases</a>
+              <a class="button primary" href="#contact">Show me your workflow</a>
+              <a class="button secondary" href="#report-demo">See a reporting example</a>
             </div>
           </div>
-          <div class="hero-panel" aria-label="Business outcomes Lane Automation focuses on">
+          <div class="hero-panel" aria-label="What happens next">
             <div>
-              <strong>Win</strong>
-              <span>more opportunities by responding faster and following up consistently</span>
+              <strong>Show me the work</strong>
+              <span>Tell me what your team repeats and where it gets stuck.</span>
             </div>
             <div>
-              <strong>Save</strong>
-              <span>paid time by reducing repetitive admin, reporting, and data entry work</span>
+              <strong>See what I’d automate</strong>
+              <span>I’ll explain what software can handle and what people should still review.</span>
             </div>
             <div>
-              <strong>See</strong>
-              <span>what is happening with clearer dashboards, alerts, and actionable information</span>
+              <strong>Get it built</strong>
+              <span>If it makes sense to move ahead, I can build the workflow and help your team put it to use.</span>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section intro">
-        <div class="container intro-grid">
-          <div>
-            <p class="eyebrow">Business-first AI</p>
-            <h2>Technology only matters when it improves the business.</h2>
+      <section class="section report-demo" id="report-demo" aria-labelledby="report-demo-title">
+        <div class="container">
+          <p class="eyebrow">Interactive example · Sample data</p>
+          <h2 id="report-demo-title">Three spreadsheets in. One weekly report out.</h2>
+          <p class="report-demo-lead">Try a small version of what I build. The workflow combines three sample spreadsheets, checks each record, and shows you what still needs a human decision. No uploads needed.</p>
+          <div class="report-demo-grid">
+            <article class="report-demo-card">
+              <p class="eyebrow">01 · Inputs</p>
+              <h3>Weekly updates</h3>
+              <ul class="report-demo-files">
+                <li><span>North.csv</span><span>2 records</span></li>
+                <li><span>South.csv</span><span>2 records</span></li>
+                <li><span>West.csv</span><span>2 records</span></li>
+              </ul>
+              <label class="report-demo-option"><input type="checkbox" id="report-demo-correct"> Fill in the missing amount in South.csv</label>
+              <button class="button primary" type="button" id="report-demo-run" aria-controls="report-demo-output" hidden>Run the automation</button>
+              <noscript><p>Enable JavaScript to run the sample.</p></noscript>
+            </article>
+            <article class="report-demo-card">
+              <p class="eyebrow">02 · Output</p>
+              <h3>Weekly summary</h3>
+              <p id="report-demo-status" role="status">Ready to run. No files have been processed yet.</p>
+              <div id="report-demo-output" hidden>
+                <table class="report-demo-table">
+                  <caption>Records by team</caption>
+                  <thead><tr><th scope="col">Team</th><th scope="col">Records</th><th scope="col">Needs review</th></tr></thead>
+                  <tbody id="report-demo-rows"></tbody>
+                </table>
+                <p id="report-demo-review" class="report-demo-review"></p>
+              </div>
+            </article>
           </div>
-          <p>
-            Most businesses lose savings and growth in small, boring places: missed follow-up, slow estimates, manual reporting, repeated data entry, messy documents, and employees stuck doing work software could help with. Lane Automation & Consulting finds those leaks and builds systems to close them.
-          </p>
+          <div class="report-demo-more" aria-label="Other examples of work I build">
+            <article><p class="eyebrow">Data entry</p><h3>Move records between systems</h3><p>Pull details from a request, check required fields, and send complete records to the right tracker.</p></article>
+            <article><p class="eyebrow">Customer follow-up</p><h3>Catch inquiries before they go cold</h3><p>Turn a missed inquiry into an assigned task and flag it if nobody has replied.</p></article>
+          </div>
+          <a class="button primary" href="#contact">Show me your workflow</a>
         </div>
       </section>
 
@@ -624,9 +652,9 @@
         <div class="container contact-grid">
           <div>
             <p class="eyebrow">Start Here</p>
-            <h2>Tell me what you want automated, improved, or built.</h2>
+            <h2>What’s one workflow you’d like to improve?</h2>
             <p>
-              If your business has repetitive work, disconnected systems, manual reports, slow follow-up, or an idea for an AI-powered tool, reach out and we can identify the highest-value place to start.
+              Tell me what you do today and what slows you down. I’ll reply by email. If a call makes sense, we’ll find a time together. No need to share files or sensitive information to get started.
             </p>
             <div class="contact-actions">
               <a class="button primary" href="mailto:ericlane87@gmail.com?subject=AI%20Automation%20Consultation">Email Lane Automation</a>
@@ -646,8 +674,8 @@
               <input type="email" name="email" autocomplete="email" required>
             </label>
             <label>
-              What do you want to improve?
-              <textarea name="message" rows="5" required></textarea>
+              What workflow would you like to improve?
+              <textarea name="message" rows="5" placeholder="Example: Every Friday we combine three spreadsheets by hand." required></textarea>
             </label>
             <button class="button primary" type="submit">Send Message</button>
           </form>
@@ -663,5 +691,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="report-demo.js"></script>
   </body>
 </html>

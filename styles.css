@@ -1569,3 +1569,91 @@ textarea:focus {
     grid-column: auto;
   }
 }
+
+/* Reporting example: keep the inputs and resulting report easy to compare. */
+.report-demo {
+  background: #f1f5f9;
+  color: #172034;
+}
+
+.report-demo-lead {
+  max-width: 64ch;
+  margin-top: 0.75rem;
+}
+
+.report-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.75rem 0;
+}
+
+.report-demo-card {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid #d3deeb;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.report-demo-card .eyebrow {
+  color: #285788;
+}
+
+.report-demo-card h3 {
+  margin: 0.35rem 0 0.8rem;
+}
+
+.report-demo-card > p:last-child {
+  margin: 0.85rem 0 0;
+}
+
+.report-demo-files {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.report-demo-files li,
+.report-demo-table th,
+.report-demo-table td {
+  padding: 0.45rem 0.55rem;
+  border-bottom: 1px solid #dce5ef;
+  text-align: left;
+}
+
+.report-demo-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-demo-table caption {
+  text-align: left;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+@media (max-width: 680px) {
+  .report-demo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.report-demo { background: #edf5f4; }
+.report-demo-card { box-shadow: 0 10px 32px rgba(16, 24, 32, 0.06); }
+.report-demo-card .eyebrow, .report-demo-more .eyebrow { color: var(--teal-dark); }
+.report-demo-files li { display: flex; justify-content: space-between; gap: 0.75rem; }
+.report-demo-files li span:last-child { color: var(--muted); font-size: 0.9rem; }
+.report-demo-option { display: flex; align-items: baseline; gap: 0.5rem; margin: 1rem 0; font-size: 0.9rem; }
+.report-demo-option input { accent-color: var(--teal); }
+.report-demo [hidden] { display: none !important; }
+.report-demo-table .needs-review { background: var(--gold-soft); color: #64420e; }
+.report-demo-review { border-left: 3px solid #a76818; background: var(--gold-soft); color: #64420e; padding: 0.65rem 0.75rem; margin: 0.75rem 0 0; overflow-wrap: anywhere; }
+.report-demo-review.is-clear { border-color: var(--green); background: var(--green-soft); color: #16573d; }
+.report-demo-more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 0 0 1.5rem; }
+.report-demo-more article { padding: 1rem 1.25rem; background: #f8fbfa; border: 1px solid #d3e1df; border-radius: 0.75rem; }
+.report-demo-more h3 { margin: 0.35rem 0; }
+.report-demo-more p:last-child { margin: 0; }
+@media (max-width: 680px) {
+  .report-demo-more { grid-template-columns: 1fr; }
+}
