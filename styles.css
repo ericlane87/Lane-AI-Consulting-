@@ -1571,3 +1571,36 @@ textarea:focus {
 @media (max-width: 680px) {
   .report-demo-more { grid-template-columns: 1fr; }
 }
+
+/* Sample workflows: show the actual inputs and outputs without client data. */
+.legacy-anchor { display: block; height: 0; scroll-margin-top: 6rem; }
+.workflow-showcase { background: var(--paper); }
+.workflow-lead { max-width: 65ch; color: var(--muted); margin: 0.8rem 0 0; }
+.workflow-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin: 1.85rem 0 1.25rem; }
+.workflow-card { display: grid; align-content: start; gap: 1rem; min-width: 0; border: 1px solid var(--line); border-radius: 1rem; padding: clamp(1rem, 2.7vw, 1.8rem); box-shadow: 0 12px 28px rgba(16,24,32,.06); }
+.workflow-card p { margin: 0; }
+.workflow-card-head { display: flex; align-items: flex-start; gap: .8rem; }
+.workflow-card-head h3 { margin: .25rem 0 0; line-height: 1.2; font-size: clamp(1.25rem,2.5vw,1.65rem); }
+.workflow-number { flex: 0 0 auto; color: var(--teal-dark); background: #e6f3f0; border-radius: .55rem; padding: .35rem .55rem; font-weight: 800; }
+.workflow-frame { background: #eef5f4; border-radius: .8rem; padding: .8rem; }
+.workflow-stage { display: flex; align-items: baseline; gap: .6rem; font-size: .88rem; color: var(--ink-2); }
+.workflow-stage > span { font-weight: 800; color: var(--teal-dark); }
+.workflow-artifact { margin-top: .75rem; background: white; border: 1px solid var(--line); border-radius: .55rem; padding: .8rem; }
+.workflow-artifact > p { display: flex; flex-wrap: wrap; gap: .4rem .75rem; justify-content: space-between; align-items: center; }
+.workflow-chip { border-radius: 99px; padding: .18rem .55rem; font-size: .76rem; font-weight: 700; }
+.review-chip { color: #64420e; background: var(--gold-soft); }
+.ready-chip { color: #16573d; background: var(--green-soft); }
+.workflow-artifact dl { margin: .6rem 0 0; }
+.workflow-artifact dl div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: .6rem; border-top: 1px solid var(--line); padding: .3rem 0; font-size: .86rem; }
+.workflow-artifact dd { margin: 0; font-weight: 650; overflow-wrap: anywhere; }
+.workflow-artifact dt { color: var(--muted); }
+.workflow-note { max-width: 65ch; margin: 0 0 1rem; color: var(--muted); }
+.workflow-about { background: var(--soft); }
+.workflow-process { margin: 1.4rem 0 0; padding: 0; list-style: none; counter-reset: workflow-step; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.workflow-process li { counter-increment: workflow-step; padding: 1rem; border: 1px solid var(--line); border-radius: .8rem; background: white; color: var(--ink); }
+.workflow-process li::before { content: "0" counter(workflow-step); display: block; font-weight: 800; color: var(--teal-dark); }
+.workflow-process li strong, .workflow-process li span { display: block; margin: .35rem 0 0; }
+.workflow-process li span { color: var(--muted); }
+@media (max-width: 720px) {
+  .workflow-grid, .workflow-process { grid-template-columns: 1fr; }
+}
