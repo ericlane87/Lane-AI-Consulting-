@@ -15,28 +15,40 @@ const updateHeader = () => {
   header.classList.toggle("scrolled", window.scrollY > 20);
 };
 
-const closeNav = () => {
-  document.body.classList.remove("nav-open");
-  nav.classList.remove("open");
-  navToggle.setAttribute("aria-expanded", "false");
+const setNavOpen = (isOpen) => {
+  document.body.classList.toggle("nav-open", isOpen);
+  nav.classList.toggle("open", isOpen);
+  navToggle.setAttribute("aria-expanded", String(isOpen));
+  navToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
 };
 
 navToggle.addEventListener("click", () => {
-  const isOpen = nav.classList.toggle("open");
-  document.body.classList.toggle("nav-open", isOpen);
-  navToggle.setAttribute("aria-expanded", String(isOpen));
+  setNavOpen(!nav.classList.contains("open"));
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && nav.classList.contains("open")) {
+    event.preventDefault();
+    setNavOpen(false);
+    navToggle.focus();
+  }
 });
 
 nav.addEventListener("click", (event) => {
-  if (event.target instanceof HTMLAnchorElement) {
-    closeNav();
+  const link = event.target.closest('a[href^="#"]');
+  if (!link || !nav.classList.contains("open")) return;
+  const destination = document.getElementById(link.hash.slice(1));
+  setNavOpen(false);
+  if (destination) {
+    destination.setAttribute("tabindex", "-1");
+    destination.focus({ preventScroll: true });
   }
 });
 
 window.addEventListener("scroll", updateHeader, { passive: true });
 window.addEventListener("resize", () => {
   if (window.innerWidth > 980) {
-    closeNav();
+    setNavOpen(false);
   }
 });
 
